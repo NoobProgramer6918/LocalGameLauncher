@@ -17,7 +17,7 @@
   "private": true,
   "devDependencies": {
     "@babel/core": "^8.1.0",
-    "@babel/preset-react": "^8.0.1",
+    "@babel/preset-react": "^8.1.5",
     "babel-loader": "^10.1.1",
     "electron": "^45.2.2",
     "electron-builder": "^26.18.0",
